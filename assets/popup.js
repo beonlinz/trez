@@ -1,6 +1,6 @@
 (function () {
   var STORAGE_KEY = 'gfh_cookie_consent';
-  var REDIRECT_URL = 'https://clickdynasty.online/';
+  var REDIRECT_URL = 'https://clickharbor.online/';
   var isLander = window.location.pathname.indexOf('lander.html') !== -1;
 
   if (!isLander && localStorage.getItem(STORAGE_KEY)) return;
